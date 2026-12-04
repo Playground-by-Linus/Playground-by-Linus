@@ -1,8 +1,8 @@
 <div align="center">
 
 <!-- 動態打字標題 -->
-<a href="https://github.com/Playgrand-by-linus">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Hey+there%2C+I'm+Linus!+%F0%9F%91%8B;Welcome+to+Playgrand-by-linus+%F0%9F%8E%AE;Turning+coffee+into+clean+code+%E2%98%95;Always+building+something+fun+%E2%9C%A8" alt="Typing SVG" />
+<a href="https://github.com/Playground-by-Linus">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Hey+there%2C+I'm+Linus!+%F0%9F%91%8B;Welcome+to+Playground-by-Linus+%F0%9F%8E%AE;Turning+coffee+into+clean+code+%E2%98%95;Always+building+something+fun+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <p>
@@ -11,10 +11,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/Playgrand-by-linus?tab=followers">
-    <img src="https://img.shields.io/github/followers/Playgrand-by-linus?label=Followers&style=flat-square&color=f97316" alt="Followers" />
+  <a href="https://github.com/Playground-by-Linus?tab=followers">
+    <img src="https://img.shields.io/github/followers/Playground-by-Linus?label=Followers&style=flat-square&color=f97316" alt="Followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Playgrand-by-linus&label=Profile+Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Playground-by-Linus&label=Profile+Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
@@ -67,12 +67,12 @@ const linus = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Playgrand-by-linus&show_icons=true&theme=tokyonight&hide_border=true" alt="Linus's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Playgrand-by-linus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Playground-by-Linus&show_icons=true&theme=tokyonight&hide_border=true" alt="Linus's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Playground-by-Linus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Playgrand-by-linus&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Playground-by-Linus&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
 
@@ -82,7 +82,7 @@ const linus = {
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Playgrand--by--linus-181717?style=for-the-badge&logo=github)](https://github.com/Playgrand-by-linus)
+[![GitHub](https://img.shields.io/badge/GitHub-Playground--by--Linus-181717?style=for-the-badge&logo=github)](https://github.com/Playground-by-Linus)
 
 *Thanks for stopping by! Have fun building!* ✨
 
