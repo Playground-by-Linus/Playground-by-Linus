@@ -1,43 +1,89 @@
-# Hi there, I'm Linus 👋
+<div align="center">
 
-歡迎來到我的 GitHub 個人主頁！我是一位熱衷於 **前端工程、全端開發與數位產品設計** 的開發者，喜歡用簡潔、可維護的程式碼打造有溫度的工具與應用。
+<!-- 動態打字標題 -->
+<a href="https://github.com/Playgrand-by-linus">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Hey+there%2C+I'm+Linus!+%F0%9F%91%8B;Welcome+to+Playgrand-by-linus+%F0%9F%8E%AE;Turning+coffee+into+clean+code+%E2%98%95;Always+building+something+fun+%E2%9C%A8" alt="Typing SVG" />
+</a>
+
+<p>
+  <strong>前端工程 × 全端實驗 × 數位遊樂場</strong><br />
+  在程式碼的世界裡邊玩邊學，打造直覺、有趣且有溫度的作品。
+</p>
+
+<p>
+  <a href="https://github.com/Playgrand-by-linus?tab=followers">
+    <img src="https://img.shields.io/github/followers/Playgrand-by-linus?label=Followers&style=flat-square&color=f97316" alt="Followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Playgrand-by-linus&label=Profile+Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
+</p>
+
+</div>
 
 ---
 
-### 🔭 關於我 (About Me)
+### 🕹️ 關於我的遊樂場 (Player Profile)
 
-- 🌱 目前專注於 **React / TypeScript / Tailwind CSS** 與現代化網頁開發
-- 🛠️ 樂於探索 **Node.js、Python、Docker** 與 **GitHub Actions** 自動化流程
-- 💡 注重使用者體驗、介面細節與系統可維護性
-- 🤝 歡迎交流 Side Project、開源專案與技術合作
+```ts
+const linus = {
+  location: "Taiwan 🇹🇼",
+  role: "Builder & Explorer",
+  playground: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Python"],
+  fuel: ["冰美式 ☕", "深夜靈感 🌙", "Lo-fi Beats 🎧"],
+  currentQuest: "把腦中的點子一個個變成能跑的專案 🚀",
+  philosophy: "寫程式就像玩樂高：先讓它動起來，再把它打磨得漂亮。",
+};
+```
+
+<details>
+<summary>🎁 點擊展開：今天的開發者隨機小檔案 (Daily Loot)</summary>
+
+- **超能力**：能在 30 秒內決定今天要不要再重構一次元件（通常會說好）
+- **常駐技能**：把複雜的需求拆成乾淨的小模組、自動化一切重複的事
+- **近期興趣**：互動網頁設計、開發者工具、AI 輔助工作流
+- **隱藏彩蛋**：如果你也喜歡做有趣的 Side Project，隨時開 Issue 或找我聊聊！
+
+</details>
 
 ---
 
-### 🧰 技術棧 (Tech Stack)
+### 🧰 裝備庫 (Tech Stack)
 
-**Frontend**
+<div align="center">
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Tools**
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
-
-### 📊 GitHub 統計 (Stats)
-
-![Linus's GitHub stats](https://github-readme-stats.vercel.app/api?username=Playgrand-by-linus&show_icons=true&theme=default&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Playgrand-by-linus&layout=compact&theme=default&hide_border=true)
+</div>
 
 ---
 
-### 📫 聯絡方式 (Get in Touch)
+### 📊 冒險紀錄 (GitHub Stats)
 
-- GitHub: [@Playgrand-by-linus](https://github.com/Playgrand-by-linus)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Playgrand-by-linus&show_icons=true&theme=tokyonight&hide_border=true" alt="Linus's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Playgrand-by-linus&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Playgrand-by-linus&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+
+</div>
+
+---
+
+### 📫 聯絡我 / 一起玩 (Connect)
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Playgrand--by--linus-181717?style=for-the-badge&logo=github)](https://github.com/Playgrand-by-linus)
+
+*Thanks for stopping by! Have fun building!* ✨
+
+</div>
