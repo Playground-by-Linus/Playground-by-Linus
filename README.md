@@ -41,4 +41,3 @@
 ### 📫 聯絡方式 (Get in Touch)
 
 - GitHub: [@Playgrand-by-linus](https://github.com/Playgrand-by-linus)
-- Website: [Playgrand-by-linus.github.io](https://github.com/Playgrand-by-linus/Playgrand-by-linus.github.io)
