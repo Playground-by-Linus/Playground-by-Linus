@@ -78,6 +78,17 @@ const linus = {
 
 ---
 
+### 📚 個人文件庫 (Personal Docs)
+
+想更深入了解我的經歷、作品或開發習慣，歡迎瀏覽以下文件：
+
+- [📄 個人履歷 (Resume / CV)](./docs/resume.md)
+- [🛠️ 作品集與專案介紹 (Portfolio)](./docs/portfolio.md)
+- [👋 個人簡介與故事 (About Me)](./docs/about.md)
+- [🧭 技術筆記與工作手冊 (Handbook)](./docs/handbook.md)
+
+---
+
 ### 📫 聯絡我 / 一起玩 (Connect)
 
 <div align="center">
