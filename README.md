@@ -2,12 +2,12 @@
 
 <!-- 動態打字標題 -->
 <a href="https://github.com/Playground-by-Linus">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Hey+there%2C+I'm+Linus!+%F0%9F%91%8B;Welcome+to+Playground-by-Linus+%F0%9F%8E%AE;Turning+coffee+into+clean+code+%E2%98%95;Always+building+something+fun+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Linus+(%E9%99%B3%E5%AE%8F%E9%9C%96)!+%F0%9F%91%8B;Brand+Marketing+%C3%97+Digital+Curation+%F0%9F%8E%A8;Storyteller+%26+AI+Workflow+Explorer+%E2%9C%A8;Welcome+to+Playground-by-Linus+%F0%9F%8E%AE" alt="Typing SVG" />
 </a>
 
 <p>
-  <strong>前端工程 × 全端實驗 × 數位遊樂場</strong><br />
-  在程式碼的世界裡邊玩邊學，打造直覺、有趣且有溫度的作品。
+  <strong>品牌行銷企劃 × 數位策展專案 × 多媒體設計 × AI 自動化實驗</strong><br />
+  用「說好故事」的思維結合數位工具，把品牌靈感變成有溫度的體驗。
 </p>
 
 <p>
@@ -25,39 +25,44 @@
 
 ```ts
 const linus = {
-  location: "Taiwan 🇹🇼",
-  role: "Builder & Explorer",
-  playground: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Python"],
-  fuel: ["冰美式 ☕", "深夜靈感 🌙", "Lo-fi Beats 🎧"],
-  currentQuest: "把腦中的點子一個個變成能跑的專案 🚀",
-  philosophy: "寫程式就像玩樂高：先讓它動起來，再把它打磨得漂亮。",
+  name: "陳宏霖 (Hung-Lin Chen / Linus)",
+  location: "Taipei, Taiwan 🇹🇼",
+  role: "Brand Marketing Lead & Digital Explorer",
+  experience: "10+ years across Retail, Cultural Curation & Digital Marketing",
+  highlights: [
+    "TSUTAYA BOOKSTORE 蔦屋書店：引進 33 個寄售品牌 (占總營收 26%)、企劃 31 檔活動、網路聲量 +180%",
+    "國立故宮博物院：執行 8 個數位展演標案、3D 數位典藏建置量 +340%",
+    "統一集團 (Mister Donut / Afternoon Tea)：社群追蹤倍增、實體會員系統導入與異業聯名",
+  ],
+  playground: ["品牌行銷", "數位策展", "UI/多媒體設計", "AI Agent 工作流"],
+  philosophy: "做個說好故事、販賣夢想的行銷人，並用數位工具放大創意。",
 };
 ```
 
 <details>
-<summary>🎁 點擊展開：今天的開發者隨機小檔案 (Daily Loot)</summary>
+<summary>🎁 點擊展開：從玩具批發公司到書店與故宮的奇幻旅程 (Fun Facts)</summary>
 
-- **超能力**：能在 30 秒內決定今天要不要再重構一次元件（通常會說好）
-- **常駐技能**：把複雜的需求拆成乾淨的小模組、自動化一切重複的事
-- **近期興趣**：互動網頁設計、開發者工具、AI 輔助工作流
-- **隱藏彩蛋**：如果你也喜歡做有趣的 Side Project，隨時開 Issue 或找我聊聊！
+- **故事起點**：從小在父親的玩具禮品批發辦公室長大，聽著業務叔叔編織玩具背後的故事，種下愛說故事的種子。
+- **跨界背景**：世新大學數位多媒體設計學系遊戲設計組畢業，寫過 PHP/JS、做過 3ds Max 與 After Effects，也當過兩屆展覽總召。
+- **跨產業歷練**：從統一超商、Afternoon Tea、Mister Donut 到國立故宮博物院與 TSUTAYA BOOKSTORE 蔦屋書店，擅長在商業零售與文化策展之間搭起橋樑。
+- **GitHub 遊樂場**：在這裡探索 AI Agent 工作流、自動化資訊監測與各種有趣的小工具！
 
 </details>
 
 ---
 
-### 🧰 裝備庫 (Tech Stack)
+### 🧰 跨界技能樹 (Skills & Tools)
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Marketing](https://img.shields.io/badge/Brand_Marketing-F97316?style=for-the-badge&logo=target&logoColor=white)
+![Curation](https://img.shields.io/badge/Digital_Curation-0EA5E9?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5_%26_CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![AI Workflows](https://img.shields.io/badge/AI_Workflows-18181B?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
@@ -80,12 +85,12 @@ const linus = {
 
 ### 📚 個人文件庫 (Personal Docs)
 
-想更深入了解我的經歷、作品或開發習慣，歡迎瀏覽以下文件：
+想更完整了解我的履歷、策展與行銷實績、個人故事與工作手冊，歡迎瀏覽：
 
 - [📄 個人履歷 (Resume / CV)](./docs/resume.md)
-- [🛠️ 作品集與專案介紹 (Portfolio)](./docs/portfolio.md)
-- [👋 個人簡介與故事 (About Me)](./docs/about.md)
-- [🧭 技術筆記與工作手冊 (Handbook)](./docs/handbook.md)
+- [🛠️ 作品集與專案實績 (Portfolio)](./docs/portfolio.md)
+- [👋 個人簡介與自傳故事 (About Me)](./docs/about.md)
+- [🧭 行銷企劃與數位工作手冊 (Handbook)](./docs/handbook.md)
 
 ---
 
@@ -93,8 +98,9 @@ const linus = {
 
 <div align="center">
 
+[![Email](https://img.shields.io/badge/Email-linus.studio%40outlook.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:linus.studio@outlook.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Playground--by--Linus-181717?style=for-the-badge&logo=github)](https://github.com/Playground-by-Linus)
 
-*Thanks for stopping by! Have fun building!* ✨
+*做個說好故事、販賣夢想的行銷人。Thanks for stopping by!* ✨
 
 </div>

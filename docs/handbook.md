@@ -1,53 +1,31 @@
-# 🧭 個人技術筆記與工作流程手冊 (Handbook)
+# 🧭 行銷企劃與數位工作手冊 (Handbook)
 
-這份手冊整理了我日常開發時遵循的習慣、Git 規範與專案檢查清單，作為自己快速啟動新專案與維持一致品質的參考基準。
-
----
-
-## 1. 常用開發環境與工具鏈
-
-- **程式語言與框架**：TypeScript / React / Vite / Tailwind CSS / Node.js / Python
-- **套件與環境管理**：`npm` / `pnpm`、`nvm`、Python `venv` / `uv`
-- **容器與自動化**：Docker、GitHub Actions
-- **終端與日常工具**：`git`、`gh` CLI、`rg` (ripgrep)、`jq`、`tmux`
+這份手冊整理了我結合 **品牌行銷策展實務** 與 **現代數位／AI 工具** 的日常工作方法，方便自己在推進專案與探索新工具時保持一致的節奏。
 
 ---
 
-## 2. Git 與 Commit 規範
+## 1. 行銷活動與策展專案檢查清單 (Campaign & Event Checklist)
 
-為了讓每個專案的歷史紀錄一目了然，採用 **Conventional Commits** 慣例：
+無論是書店講座、品牌聯名還是數位展覽，從發想到落地依序確認：
 
-| 前綴 | 用途 | 範例 |
-| :--- | :--- | :--- |
-| `feat:` | 新增功能 | `feat: add dark mode toggle` |
-| `fix:` | 修復錯誤 | `fix: resolve mobile navbar overflow` |
-| `docs:` | 文件更新 | `docs: update resume and portfolio` |
-| `style:` | 格式與樣式調整（不影響邏輯） | `style: format CSS tokens` |
-| `refactor:` | 重構程式碼 | `refactor: extract api client helper` |
-| `chore:` | 建置工具、套件或雜項維護 | `chore: bump vite to v8` |
-
-### 分支策略（個人專案）
-- `main`：隨時保持可部署、可建置的穩定狀態。
-- `feat/<name>` / `fix/<name>`：較大的功能或實驗先開分支，驗證通過後再合併回 `main`。
+- [ ] **核心故事與受眾**：一句話說清楚「為什麼值得來／值得看」，以及目標客群在乎的體驗是什麼。
+- [ ] **跨部門與廠商對齊**：確認檔期時程、場地動線、物料規格（平面／數位／陳列道具）與權責分工。
+- [ ] **通路與社群節奏**：規劃前導預熱、活動當日即時紀錄、活動後延伸回顧（FB / IG / LINE 官方帳號）。
+- [ ] **預算與效益追蹤**：記錄預算執行狀況、參與人數、品牌聲量變化與營收占比，作為下次提案依據。
 
 ---
 
-## 3. 新專案啟動檢查清單 (New Project Checklist)
+## 2. 數位與多媒體工具箱
 
-每次開一個新專案時，依序確認以下項目：
-
-- [ ] **明確目標**：用一句話寫清楚這個專案要解決什麼問題（寫在 `README.md` 第一段）。
-- [ ] **型別與 Lint**：設定 TypeScript 嚴格模式與 Linter（`oxlint` / `eslint`），從第一天就保持乾淨。
-- [ ] **環境可重現**：確保有 `.gitignore`、lockfile（`package-lock.json` / `pnpm-lock.yaml`）與 `.env.example`（不提交任何真實密鑰）。
-- [ ] **自動化驗證**：加上基本的 `lint` 與 `build` 指令，必要時配置 GitHub Actions CI。
-- [ ] **文件同步**：完成一個里程碑後，順手更新 `README.md` 截圖或使用說明。
+- **視覺與影音**：Adobe Photoshop、Illustrator、After Effects、3ds Max
+- **網頁與前端基礎**：HTML5 / CSS3、JavaScript、GitHub Pages / Vite
+- **文書與專案管理**：Excel（預算與數據分析）、PowerPoint（提案簡報）、Visio（流程圖）
+- **自動化與 AI 協作**：GitHub Actions（定時監測與部署）、AI Agent 工作流（資料彙整、圖卡與文件生成）
 
 ---
 
-## 4. AI 輔助開發原則
+## 3. GitHub 實驗室維護習慣
 
-在使用 AI 工具協助寫程式與規劃架構時，遵循以下原則：
-
-1. **先定義邊界與驗收條件**：先講清楚需求、技術棧限制與預期結果，再開始生成程式碼。
-2. **小步驗證**：每完成一個模組就執行 `lint`、`build` 或測試，不累積大量未驗證的改動。
-3. **保留人工審查**：關鍵邏輯、權限控管與安全性設定（例如 API Key、CORS、Auth）必須親自檢查過才提交。
+- **文件先行**：每個實驗專案在 `README.md` 寫清楚目標與使用方式。
+- **隱私安全**：公開儲存庫絕對不提交個人手機、住址或真實 API 金鑰。
+- **小步迭代**：每次調整後確認連結、排版與內容正確再提交 (`docs:` / `feat:` / `fix:`)。
