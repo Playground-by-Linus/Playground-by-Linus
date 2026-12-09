@@ -1,17 +1,22 @@
-# 📄 陳宏霖 (Hung-Lin Chen / Linus) — 個人履歷
-
-> 具備 **品牌行銷企劃 × 數位策展專案 × 多媒體設計** 跨界背景，擁有逾十年零售品牌、文化館舍與數位社群實戰經驗。
+[← 回到個人主頁](../README.md) · [文件總覽](./README.md) · **履歷** · [作品集](./portfolio.md) · [自傳故事](./about.md) · [工作手冊](./handbook.md)
 
 ---
 
+# 📄 陳宏霖 (Hung-Lin Chen / Linus) — 個人履歷
+
+> [!NOTE]
+> 具備 **品牌行銷企劃 × 數位策展專案 × 多媒體設計** 跨界背景，擁有逾十年零售品牌、文化館舍與數位社群實戰經驗，並持續探索 AI 數位工作流。
+
 ## 基本資料
 
-- **姓名**：陳宏霖（Hung-Lin Chen / Linus）
-- **所在地**：台北市北投區（Taipei, Taiwan 🇹🇼）
-- **希望職稱**：品牌行銷企劃 / 行銷主管 / 數位策展專案管理
-- **Email**：[linus.studio@outlook.com](mailto:linus.studio@outlook.com)
-- **GitHub**：[github.com/Playground-by-Linus](https://github.com/Playground-by-Linus)
-- **作品集連結**：[issuu.com/hunglin88/docs/2020___2](https://issuu.com/hunglin88/docs/2020___2)
+| 項目 | 內容 |
+| :--- | :--- |
+| **姓名** | 陳宏霖（Hung-Lin Chen / Linus） |
+| **所在地** | 台北市北投區（Taipei, Taiwan 🇹🇼） |
+| **定位** | 品牌行銷企劃 / 行銷主管 / 數位策展專案管理 |
+| **Email** | [linus.studio@outlook.com](mailto:linus.studio@outlook.com) |
+| **GitHub** | [github.com/Playground-by-Linus](https://github.com/Playground-by-Linus) |
+| **作品集** | [issuu.com/hunglin88/docs/2020___2](https://issuu.com/hunglin88/docs/2020___2) |
 
 ---
 
@@ -78,3 +83,7 @@
 - **世新大學 (Shih Hsin University)** — 數位多媒體設計學系 遊戲設計組（2009 — 2014）
 - **語言能力**：中文（精通）、台語（精通）、英語（普通 / 中等）、日語（略懂）
 - **兵役狀況**：役畢（2014 年 8 月退伍）
+
+---
+
+[← 回到個人主頁](../README.md) · [下一篇：作品集與實績 →](./portfolio.md)

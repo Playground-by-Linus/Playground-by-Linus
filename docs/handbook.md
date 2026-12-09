@@ -1,3 +1,7 @@
+[← 回到個人主頁](../README.md) · [文件總覽](./README.md) · [履歷](./resume.md) · [作品集](./portfolio.md) · [自傳故事](./about.md) · **工作手冊**
+
+---
+
 # 🧭 行銷企劃與數位工作手冊 (Handbook)
 
 這份手冊整理了我結合 **品牌行銷策展實務** 與 **現代數位／AI 工具** 的日常工作方法，方便自己在推進專案與探索新工具時保持一致的節奏。
@@ -17,10 +21,12 @@
 
 ## 2. 數位與多媒體工具箱
 
-- **視覺與影音**：Adobe Photoshop、Illustrator、After Effects、3ds Max
-- **網頁與前端基礎**：HTML5 / CSS3、JavaScript、GitHub Pages / Vite
-- **文書與專案管理**：Excel（預算與數據分析）、PowerPoint（提案簡報）、Visio（流程圖）
-- **自動化與 AI 協作**：GitHub Actions（定時監測與部署）、AI Agent 工作流（資料彙整、圖卡與文件生成）
+| 領域 | 常用工具與實作 |
+| :--- | :--- |
+| **視覺與影音** | Adobe Photoshop、Illustrator、After Effects、3ds Max |
+| **網頁與前端基礎** | HTML5 / CSS3、JavaScript、GitHub Pages / Vite |
+| **文書與專案管理** | Excel（預算與數據分析）、PowerPoint（提案簡報）、Visio（流程圖） |
+| **自動化與 AI 協作** | GitHub Actions（定時監測與部署）、AI Agent 工作流（資料彙整、圖卡與文件生成） |
 
 ---
 
@@ -28,4 +34,8 @@
 
 - **文件先行**：每個實驗專案在 `README.md` 寫清楚目標與使用方式。
 - **隱私安全**：公開儲存庫絕對不提交個人手機、住址或真實 API 金鑰。
-- **小步迭代**：每次調整後確認連結、排版與內容正確再提交 (`docs:` / `feat:` / `fix:`)。
+- **小步迭代**：每次調整後確認連結、排版與內容正確再提交（`docs:` / `feat:` / `fix:`）。
+
+---
+
+[← 上一篇：自傳故事](./about.md) · [回到個人主頁 →](../README.md)
