@@ -42,7 +42,7 @@ const linus = {
 <details>
 <summary>📖 延伸閱讀：跨界職涯脈絡與設計背景</summary>
 
-- **雙重優勢**：私立世新大學數位多媒體設計學系畢業，兼備「商業企劃思維」與「獨立視覺執行力（KV、海報、POP、DM、多語系菜單）」，能大幅縮短溝通流程並降低外包成本。
+- **雙重優勢**：私立世新大學數位多媒體設計學系畢業，兼備「商業企劃思維」與「獨立視覺執行力（KV、海報、POP、DM、多語系菜單）」，能大幅縮短溝通流程並提升執行效率。
 - **完整故事**：閱讀 [自傳與職涯故事](./docs/about.md)
 
 </details>
@@ -62,7 +62,7 @@ const linus = {
 
 <div align="center">
 
-**聯絡方式**：[linus.studio@outlook.com](mailto:linus.studio@outlook.com) · [GitHub (@Playground-by-Linus)](https://github.com/Playground-by-Linus) · [早期作品集 (Issuu)](https://issuu.com/hunglin88/docs/2020___2)
+**聯絡方式**：[linus.studio@outlook.com](mailto:linus.studio@outlook.com) · [GitHub (@Playground-by-Linus)](https://github.com/Playground-by-Linus)
 
 *Thanks for stopping by. Have fun building!*
 
