@@ -2,7 +2,7 @@
 
 ---
 
-# 📄 陳宏霖 (Linus Chen) — 個人履歷
+# 📄 Linus — 個人履歷
 
 > [!NOTE]
 > **品牌行銷企劃主任｜跨界策展 × 視覺設計統籌**
@@ -12,7 +12,7 @@
 
 | 項目 | 內容 |
 | :--- | :--- |
-| **姓名** | 陳宏霖（Linus Chen） |
+| **名字** | Linus |
 | **所在地** | 台北市（Taipei, Taiwan 🇹🇼） |
 | **專業定位** | 品牌行銷企劃、跨界策展統籌、全端視覺設計 |
 | **Email** | [linus.studio@outlook.com](mailto:linus.studio@outlook.com) |

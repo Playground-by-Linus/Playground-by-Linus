@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Playground-by-Linus">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Linus+Chen+(%E9%99%B3%E5%AE%8F%E9%9C%96)!+%F0%9F%91%8B;Brand+Marketing+%C3%97+Curation+%C3%97+Visual+Design+%F0%9F%8E%A8;AI+Workflow+%26+Automation+Explorer+(Gemini+%2F+Claude+%2F+Cursor)+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=640&lines=Hey+there%2C+I'm+Linus!+%F0%9F%91%8B;Brand+Marketing+%C3%97+Curation+%C3%97+Visual+Design+%F0%9F%8E%A8;AI+Workflow+%26+Automation+Explorer+(Gemini+%2F+Claude+%2F+Cursor)+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <p>
@@ -18,7 +18,7 @@
 
 ```ts
 const linus = {
-  name: "陳宏霖 (Linus Chen)",
+  name: "Linus",
   location: "Taipei, Taiwan 🇹🇼",
   role: "品牌行銷企劃主任｜跨界策展 × 視覺設計統籌",
   experience: "10+ 年（連鎖零售 × 國家級博物館策展 × 日系複合式書店）",
