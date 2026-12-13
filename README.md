@@ -62,7 +62,7 @@ const linus = {
 
 <div align="center">
 
-**聯絡方式**：[linus.studio@outlook.com](mailto:linus.studio@outlook.com) · [GitHub (@Playground-by-Linus)](https://github.com/Playground-by-Linus)
+**聯絡與門戶**：[🌐 個人網頁 (GitHub Pages)](https://playground-by-linus.github.io/Playground-by-Linus/) · [linus.studio@outlook.com](mailto:linus.studio@outlook.com) · [GitHub (@Playground-by-Linus)](https://github.com/Playground-by-Linus)
 
 *Thanks for stopping by. Have fun building!*
 

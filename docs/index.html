@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linus — 品牌行銷企劃 × 跨界策展 × 視覺設計</title>
+  <meta name="description" content="Linus 的個人主頁與作品集：跨足日系複合式書店、國家級博物館新媒體策展與連鎖餐飲零售，結合商業企劃、全端視覺設計與 AI 數位工作流。" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand-mark" id="brand-home">
+        <span class="brand-title">Playground by Linus</span>
+        <span class="brand-issue">Taipei · Portfolio</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="切換導覽選單" aria-expanded="false">選單</button>
+
+      <nav aria-label="主要導覽">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#experience">職涯脈絡</a></li>
+          <li><a href="#portfolio">作品集與策展</a></li>
+          <li><a href="#handbook">工具與工作法</a></li>
+          <li><a href="#about">關於 Linus</a></li>
+          <li><a href="#contact">聯絡</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">Brand Marketing · Curation · Visual Design · AI Workflow</p>
+          <h1 class="hero-headline">
+            把跨界資源整合起來，<br />
+            讓品牌故事落地成 <em>有溫度的體驗</em>。
+          </h1>
+          <p class="hero-lead">
+            我是 <strong>Linus</strong>，擁有超過十年品牌行銷、跨界策展與視覺設計實務經驗，職涯橫跨連鎖餐飲零售、國家級博物館數位策展與日系複合式書店品牌。
+          </p>
+          <blockquote class="hero-quote">
+            「兼具商業企劃思維與獨立視覺執行力，將品牌故事轉化為具商業價值的實體與數位體驗。」
+          </blockquote>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn-primary" id="hero-cta-portfolio">探索作品與策展</a>
+            <a href="#experience" class="btn-secondary" id="hero-cta-experience">瀏覽職涯經歷</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame" style="margin:0;">
+            <img src="./assets/hero-curation.jpg" alt="結合書店選品策展、咖啡餐飲與數位光影的策展空間意象" />
+          </figure>
+          <div class="hero-caption">
+            <span>CURATION × RETAIL × DIGITAL</span>
+            <span>TAIPEI, TAIWAN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-cream" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">01 / Experience</div>
+          <div>
+            <h2 class="section-title">跨界職涯脈絡</h2>
+            <p class="section-subtitle">
+              從連鎖餐飲會員營運、數位社群內容操作、國家級博物館新媒體策展，到書店與餐飲雙業態整合行銷。
+            </p>
+          </div>
+        </div>
+
+        <div class="experience-layout reveal">
+          <div class="exp-tabs" role="tablist" aria-label="工作經歷切換">
+            <button class="exp-tab active" role="tab" aria-selected="true" data-exp="tsutaya" id="tab-tsutaya">
+              <span class="exp-tab-period">2020/7 — 至今</span>
+              <span class="exp-tab-brand">TSUTAYA BOOKSTORE &amp; WIRED TOKYO</span>
+              <span class="exp-tab-role">品牌行銷企劃主任｜得利影視</span>
+            </button>
+            <button class="exp-tab" role="tab" aria-selected="false" data-exp="npm" id="tab-npm">
+              <span class="exp-tab-period">2018/5 — 2020/7</span>
+              <span class="exp-tab-brand">國立故宮博物院</span>
+              <span class="exp-tab-role">研究助理 / 展覽承辦窗口</span>
+            </button>
+            <button class="exp-tab" role="tab" aria-selected="false" data-exp="misterdonut" id="tab-misterdonut">
+              <span class="exp-tab-period">2017/6 — 2018/3</span>
+              <span class="exp-tab-brand">Mister Donut Taiwan</span>
+              <span class="exp-tab-role">數位行銷企劃專員｜統一多拿滋</span>
+            </button>
+            <button class="exp-tab" role="tab" aria-selected="false" data-exp="afternoontea" id="tab-afternoontea">
+              <span class="exp-tab-period">2015/8 — 2017/6</span>
+              <span class="exp-tab-brand">Afternoon Tea Taiwan</span>
+              <span class="exp-tab-role">行銷企劃專員｜統一午茶風光</span>
+            </button>
+          </div>
+
+          <article class="exp-panel" id="exp-panel" aria-live="polite">
+            <!-- Populated by app.js -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">02 / Portfolio</div>
+          <div>
+            <h2 class="section-title">策展實績與視覺作品整理</h2>
+            <p class="section-subtitle">
+              收錄雙業態品牌策展、2015–2020 博物館新媒體藝術與餐飲零售視覺企劃，以及近期 AI 自動化工作流探索。
+            </p>
+          </div>
+        </div>
+
+        <!-- Featured Banner -->
+        <div class="featured-banner reveal">
+          <div class="featured-banner-media">
+            <img src="./assets/museum-exhibition.jpg" alt="博物館新媒體藝術展覽與互動光影空間" />
+          </div>
+          <div class="featured-banner-body">
+            <div class="featured-label">Featured Archive · 2018 — 2020</div>
+            <h3 class="featured-title">新媒體藝術策展、沉浸投影劇場與文化互動裝置</h3>
+            <p class="featured-desc">
+              於國立故宮博物院擔任展覽承辦窗口期間，統籌跨館移展、沉浸式聲光劇場與即時演算互動展件，結合政府標案管理與軟硬體整合，讓古典文物以當代數位語言與觀眾對話。
+            </p>
+            <button class="btn-light-outline" id="open-featured-case" data-case="npm-animal">閱讀策展專案整理 →</button>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal" role="group" aria-label="作品類別篩選">
+          <button class="filter-btn active" data-filter="all" id="filter-all">全部作品</button>
+          <button class="filter-btn" data-filter="curation" id="filter-curation">雙業態策展</button>
+          <button class="filter-btn" data-filter="museum" id="filter-museum">博物館新媒體</button>
+          <button class="filter-btn" data-filter="social" id="filter-social">數位社群</button>
+          <button class="filter-btn" data-filter="retail" id="filter-retail">門市廣宣設計</button>
+          <button class="filter-btn" data-filter="ai" id="filter-ai">AI 工作流</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid reveal" id="portfolio-grid">
+          <!-- Cards populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Handbook & Toolbox -->
+    <section class="section section-cream" id="handbook">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">03 / Method &amp; Stack</div>
+          <div>
+            <h2 class="section-title">工作方法與數位工具箱</h2>
+            <p class="section-subtitle">
+              將跨界策展流程結構化，並結合 Adobe 視覺工具與 Gemini、Claude、Cursor 加速企劃與跨店營運數位化。
+            </p>
+          </div>
+        </div>
+
+        <div class="handbook-grid reveal">
+          <!-- Toolbox -->
+          <div class="panel-box">
+            <h3 class="panel-box-title">核心專長與設計／AI 工具箱</h3>
+            <p class="panel-box-desc">從品牌策略談判到主視覺完稿與數位自動化的一站式實務配置。</p>
+
+            <div class="tool-group">
+              <div class="tool-group-label">BRAND &amp; CURATION</div>
+              <div class="tool-group-items">品牌策略擬定、跨界聯名策展、商場檔期談判、公關媒體整合、社群經營與會員分析、預算編製控管</div>
+            </div>
+            <div class="tool-group">
+              <div class="tool-group-label">VISUAL &amp; MULTIMEDIA</div>
+              <div class="tool-group-items">Adobe Photoshop、Adobe Illustrator、After Effects、3ds Max（KV / 海報 / POP / 多語系菜單 / 展件）</div>
+            </div>
+            <div class="tool-group">
+              <div class="tool-group-label">GENERATIVE AI &amp; AUTOMATION</div>
+              <div class="tool-group-items">Gemini、Claude、Cursor、GitHub Actions（AI 輔助企劃發想、跨店營運資訊整合與自動化工作流）</div>
+            </div>
+            <div class="tool-group">
+              <div class="tool-group-label">OFFICE &amp; WEB</div>
+              <div class="tool-group-items">Excel / PowerPoint / Word、Visio、HTML / CSS / PHP</div>
+            </div>
+          </div>
+
+          <!-- Interactive Curation Checklist -->
+          <div class="panel-box">
+            <h3 class="panel-box-title">跨界策展與快閃活動檢核表</h3>
+            <p class="panel-box-desc">可點擊勾選的實戰執行清單，進度會自動保留於瀏覽器中。</p>
+
+            <ul class="checklist" id="curation-checklist">
+              <li class="checklist-item">
+                <input type="checkbox" id="chk-1" />
+                <label class="checklist-text" for="chk-1"><strong>核心故事與商業目標</strong>：對齊品牌調性、檔期目標與受眾體驗。</label>
+              </li>
+              <li class="checklist-item">
+                <input type="checkbox" id="chk-2" />
+                <label class="checklist-text" for="chk-2"><strong>商場與外部談判</strong>：確認百貨檔期資源、場地租借條件、公關曝光與異業聯名權益。</label>
+              </li>
+              <li class="checklist-item">
+                <input type="checkbox" id="chk-3" />
+                <label class="checklist-text" for="chk-3"><strong>票務與現場營運</strong>：完成 Accupass 票務上架、動線規劃、跨店人員簡報與現場檢核。</label>
+              </li>
+              <li class="checklist-item">
+                <input type="checkbox" id="chk-4" />
+                <label class="checklist-text" for="chk-4"><strong>全端視覺一體化</strong>：產出活動主視覺（KV）、門市海報、POP 陳列物、商場 DM 與多語系菜單。</label>
+              </li>
+              <li class="checklist-item">
+                <input type="checkbox" id="chk-5" />
+                <label class="checklist-text" for="chk-5"><strong>預算與成效覆盤</strong>：追蹤預算執行、來客互動與社群聲量回饋。</label>
+              </li>
+            </ul>
+
+            <div class="checklist-footer">
+              <span id="checklist-status">已完成 0 / 5 項</span>
+              <button class="reset-btn" id="reset-checklist">重置清單</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-index">04 / About Linus</div>
+          <div>
+            <h2 class="section-title">關於我與品牌敘事觀</h2>
+            <p class="section-subtitle">從數位多媒體設計背景出發，在零售、博物館與複合式書店之間累積跨界整合力。</p>
+          </div>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-prose">
+            <p>
+              自 2020 年起擔任 <strong>品牌行銷企劃主任</strong>，主導 <strong>TSUTAYA BOOKSTORE</strong> 與複合式餐飲 <strong>WIRED TOKYO</strong>（信義店、台中市政店）之品牌行銷與營運企劃。在同時面對書店選品與餐飲營運的雙業態挑戰下，我負責擬定年度行銷檔期與預算控管，並與百貨商場、媒體公關及外部品牌接洽異業聯名與快閃策展，統籌從活動提案、<strong>Accupass</strong> 票務、場地租借到現場落地的完整流程。同時，我也獨立包辦活動主視覺（KV）、門市海報、POP、商場 DM 及多語系菜單等全端視覺設計，確保品牌調性一致並大幅提升執行效率。
+            </p>
+            <p>
+              在此之前，我曾於 <strong>國立故宮博物院</strong> 擔任研究助理，透過公部門招標與跨廠商協調經驗，以承辦身分完成全台多場大型數位展覽與新媒體劇場製作，深化了大型專案管理與說故事的能力。更早於 <strong>統一集團（Afternoon Tea 與 Mister Donut）</strong> 期間，則紮實累積了實體會員系統導入、消費者行為分析，以及透過精準內容策略帶動品牌 Instagram 與 LINE 官方帳號社群成長的數位實戰經驗。
+            </p>
+            <p>
+              <strong>世新大學數位多媒體設計學系</strong> 畢業與擔任畢業展演總召的歷練，培養了我樂觀抗壓、善於跨界溝通的特質；從小接觸各式玩具與禮品企劃故事的成長環境，也讓我始終熱愛把品牌背後的想像力，轉化為人們走進空間時能真實感受到的溫度。
+            </p>
+          </div>
+
+          <aside class="about-aside">
+            <div class="aside-block">
+              <div class="aside-label">Base</div>
+              <div class="aside-val">台北市（Taipei, Taiwan）</div>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">Education</div>
+              <div class="aside-val">私立世新大學｜數位多媒體設計學系 學士</div>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">Languages</div>
+              <div class="aside-val">中文（精通）、台語（精通）、英文（中等）、日文（略懂）</div>
+            </div>
+            <div class="aside-block">
+              <div class="aside-label">Focus</div>
+              <div class="aside-val">品牌策略 × 跨界策展 × 全端視覺 × AI 工作流</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div>
+        <h2 class="footer-title">Let’s build something memorable.</h2>
+        <p class="footer-sub">歡迎交流品牌策展、跨界聯名、視覺統籌或 AI 工作流實驗。</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:linus.studio@outlook.com" id="footer-email">linus.studio@outlook.com</a>
+        <a href="https://github.com/Playground-by-Linus" target="_blank" rel="noopener noreferrer" id="footer-github">GitHub @Playground-by-Linus</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="關閉視窗">✕</button>
+      <div class="modal-meta" id="modal-meta"></div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-org" id="modal-org"></p>
+      <div class="modal-body" id="modal-body"></div>
+      <ul class="modal-highlights" id="modal-highlights"></ul>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
