@@ -4,18 +4,22 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light dark;
   --bg-paper: #fbf9f5;
   --bg-cream: #f4efe6;
   --bg-card: #ffffff;
   --bg-ink: #1c1917;
+  --bg-surface-dark: #1c1917;
 
   --ink-primary: #1c1917;
   --ink-secondary: #44403c;
-  --ink-muted: #78716c;
+  --ink-muted: #655e58;
   --ink-on-dark: #faf7f2;
 
   --accent: #b4532a;
   --accent-soft: #f5ebe4;
+  --btn-ink-bg: #1c1917;
+  --btn-ink-fg: #faf7f2;
   --border-hairline: #e6dfd5;
   --border-strong: #d2c7b8;
 
@@ -28,6 +32,50 @@
   --radius-sm: 4px;
   --radius-md: 10px;
   --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-paper: #141210;
+  --bg-cream: #1c1917;
+  --bg-card: #231f1c;
+  --bg-ink: #f5f2eb;
+  --bg-surface-dark: #1c1917;
+
+  --ink-primary: #f5f2eb;
+  --ink-secondary: #d6d0c7;
+  --ink-muted: #a8a29e;
+  --ink-on-dark: #f5f2eb;
+
+  --accent: #e3835a;
+  --accent-soft: rgba(227, 131, 90, 0.16);
+  --btn-ink-bg: #f5f2eb;
+  --btn-ink-fg: #141210;
+  --border-hairline: #332d28;
+  --border-strong: #4a423b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg-paper: #141210;
+    --bg-cream: #1c1917;
+    --bg-card: #231f1c;
+    --bg-ink: #f5f2eb;
+    --bg-surface-dark: #1c1917;
+
+    --ink-primary: #f5f2eb;
+    --ink-secondary: #d6d0c7;
+    --ink-muted: #a8a29e;
+    --ink-on-dark: #f5f2eb;
+
+    --accent: #e3835a;
+    --accent-soft: rgba(227, 131, 90, 0.16);
+    --btn-ink-bg: #f5f2eb;
+    --btn-ink-fg: #141210;
+    --border-hairline: #332d28;
+    --border-strong: #4a423b;
+  }
 }
 
 *,
@@ -79,16 +127,60 @@ button {
   cursor: pointer;
 }
 
-/* Reading Progress Bar */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Skip Link (WCAG 2.4.1) */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1002;
+  padding: 10px 16px;
+  background-color: var(--btn-ink-bg);
+  color: var(--btn-ink-fg);
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Reading Progress Bar (Compositor-only Scroll-Driven Animation + JS fallback) */
 .reading-progress {
   position: fixed;
   top: 0;
   left: 0;
+  width: 100%;
   height: 2px;
-  width: 0%;
   background-color: var(--accent);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
   z-index: 1001;
-  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes grow-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .reading-progress {
+      animation: grow-progress auto linear;
+      animation-timeline: scroll();
+    }
+  }
 }
 
 .container {
@@ -105,7 +197,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(251, 249, 245, 0.9);
+  background: color-mix(in srgb, var(--bg-paper) 90%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-hairline);
@@ -178,12 +270,40 @@ button {
   width: 100%;
 }
 
+.masthead-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  min-height: 36px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+}
+
+.theme-toggle:hover {
+  border-color: var(--ink-primary);
+  color: var(--ink-primary);
+  background-color: var(--bg-cream);
+}
+
 .nav-toggle {
   display: none;
   background: none;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   padding: 6px 10px;
+  min-height: 36px;
   font-size: 0.85rem;
   color: var(--ink-primary);
 }
@@ -257,18 +377,19 @@ button {
   align-items: center;
   gap: 8px;
   padding: 12px 24px;
-  background-color: var(--ink-primary);
-  color: var(--ink-on-dark);
-  border: 1px solid var(--ink-primary);
+  background-color: var(--btn-ink-bg);
+  color: var(--btn-ink-fg);
+  border: 1px solid var(--btn-ink-bg);
   border-radius: var(--radius-sm);
   font-size: 0.92rem;
   font-weight: 500;
-  transition: background-color var(--transition), transform var(--transition);
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
 }
 
 .btn-primary:hover {
   background-color: var(--accent);
   border-color: var(--accent);
+  color: #faf7f2;
   transform: translateY(-1px);
 }
 
@@ -491,8 +612,9 @@ button {
 .featured-banner {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  background-color: var(--bg-ink);
+  background-color: var(--bg-surface-dark);
   color: var(--ink-on-dark);
+  border: 1px solid var(--border-hairline);
   border-radius: var(--radius-md);
   overflow: hidden;
   margin-bottom: 40px;
@@ -574,9 +696,9 @@ button {
 }
 
 .filter-btn.active {
-  background-color: var(--ink-primary);
-  border-color: var(--ink-primary);
-  color: var(--ink-on-dark);
+  background-color: var(--btn-ink-bg);
+  border-color: var(--btn-ink-bg);
+  color: var(--btn-ink-fg);
 }
 
 .portfolio-grid {
@@ -844,7 +966,7 @@ button {
    ========================================================================== */
 .site-footer {
   padding: 56px 0;
-  background-color: var(--bg-ink);
+  background-color: var(--bg-surface-dark);
   color: var(--ink-on-dark);
 }
 
@@ -889,35 +1011,67 @@ button {
 }
 
 /* ==========================================================================
-   Modal (Case Study Reader)
+   Modal (Native Top-Layer Case Study Reader)
    ========================================================================== */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(28, 25, 23, 0.56);
-  backdrop-filter: blur(4px);
-  z-index: 500;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
+dialog.case-modal {
+  margin: auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: min(680px, calc(100vw - 32px));
+  width: 100%;
+  max-height: 86vh;
+  overflow: visible;
+  color: var(--ink-primary);
 }
 
-.modal-backdrop.open {
-  display: flex;
+dialog.case-modal:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.case-modal::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(20, 18, 16, 0.62);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.case-modal {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+    transition:
+      opacity 0.24s ease,
+      transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      display 0.24s allow-discrete,
+      overlay 0.24s allow-discrete;
+  }
+
+  dialog.case-modal[open] {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  @starting-style {
+    dialog.case-modal[open] {
+      opacity: 0;
+      transform: translateY(10px) scale(0.985);
+    }
+  }
 }
 
 .modal-dialog {
   width: 100%;
-  max-width: 680px;
   max-height: 86vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
   background-color: var(--bg-paper);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
   padding: 40px;
   position: relative;
-  box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.35);
 }
 
 .modal-close {
@@ -977,7 +1131,7 @@ button {
 }
 
 /* ==========================================================================
-   Scroll Reveal
+   Scroll Reveal & Reduced Motion
    ========================================================================== */
 .reveal {
   opacity: 0;
@@ -988,6 +1142,23 @@ button {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .btn-primary:hover,
+  .work-card:hover {
+    transform: none;
+  }
 }
 
 /* ==========================================================================

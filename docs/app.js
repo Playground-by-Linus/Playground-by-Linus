@@ -162,9 +162,50 @@ const PORTFOLIO_DATA = [
 ];
 
 /* --------------------------------------------------------------------------
-   Experience Tabs
+   Theme Toggle (System Preference + Manual Override)
    -------------------------------------------------------------------------- */
-const expTabs = document.querySelectorAll(".exp-tab");
+const THEME_STORAGE_KEY = "linus_theme_v1";
+const themeToggle = document.getElementById("theme-toggle");
+
+function getEffectiveTheme() {
+  const explicit = document.documentElement.getAttribute("data-theme");
+  if (explicit === "dark" || explicit === "light") return explicit;
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function updateThemeToggleUI(theme) {
+  if (!themeToggle) return;
+  const isDark = theme === "dark";
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", isDark ? "切換為淺色模式" : "切換為深色模式");
+  const label = themeToggle.querySelector(".theme-toggle-label");
+  if (label) label.textContent = isDark ? "淺色" : "深色";
+}
+
+try {
+  const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+  if (savedTheme === "dark" || savedTheme === "light") {
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  }
+} catch (_) {}
+
+updateThemeToggleUI(getEffectiveTheme());
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = getEffectiveTheme() === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", nextTheme);
+    updateThemeToggleUI(nextTheme);
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+    } catch (_) {}
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Experience Tabs (WAI-ARIA Tabs Pattern + Keyboard Navigation)
+   -------------------------------------------------------------------------- */
+const expTabs = Array.from(document.querySelectorAll(".exp-tab"));
 const expPanel = document.getElementById("exp-panel");
 
 function renderExperience(key) {
@@ -183,15 +224,41 @@ function renderExperience(key) {
   `;
 }
 
-expTabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    expTabs.forEach((t) => {
-      t.classList.remove("active");
-      t.setAttribute("aria-selected", "false");
-    });
-    tab.classList.add("active");
-    tab.setAttribute("aria-selected", "true");
-    renderExperience(tab.dataset.exp);
+function activateExpTab(tab, moveFocus = false) {
+  expTabs.forEach((t) => {
+    t.classList.remove("active");
+    t.setAttribute("aria-selected", "false");
+    t.setAttribute("tabindex", "-1");
+  });
+  tab.classList.add("active");
+  tab.setAttribute("aria-selected", "true");
+  tab.setAttribute("tabindex", "0");
+  if (expPanel && tab.id) {
+    expPanel.setAttribute("aria-labelledby", tab.id);
+  }
+  if (moveFocus) tab.focus();
+  renderExperience(tab.dataset.exp);
+}
+
+expTabs.forEach((tab, index) => {
+  tab.addEventListener("click", () => activateExpTab(tab));
+
+  tab.addEventListener("keydown", (e) => {
+    let nextIndex = null;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+      nextIndex = (index + 1) % expTabs.length;
+    } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+      nextIndex = (index - 1 + expTabs.length) % expTabs.length;
+    } else if (e.key === "Home") {
+      nextIndex = 0;
+    } else if (e.key === "End") {
+      nextIndex = expTabs.length - 1;
+    }
+
+    if (nextIndex !== null) {
+      e.preventDefault();
+      activateExpTab(expTabs[nextIndex], true);
+    }
   });
 });
 
@@ -243,7 +310,7 @@ filterBtns.forEach((btn) => {
 });
 
 /* --------------------------------------------------------------------------
-   Case Study Modal
+   Case Study Modal (Native <dialog> + closedby="any" fallback)
    -------------------------------------------------------------------------- */
 const modal = document.getElementById("case-modal");
 const modalClose = document.getElementById("modal-close");
@@ -263,14 +330,16 @@ function openCaseModal(caseId) {
   modalBody.innerHTML = item.body.map((p) => `<p>${p}</p>`).join("");
   modalHighlights.innerHTML = item.highlights.map((h) => `<li>${h}</li>`).join("");
 
-  modal.classList.add("open");
-  document.body.style.overflow = "hidden";
+  if (typeof modal.showModal === "function") {
+    modal.showModal();
+  }
 }
 
 function closeCaseModal() {
   if (!modal) return;
-  modal.classList.remove("open");
-  document.body.style.overflow = "";
+  if (typeof modal.close === "function" && modal.open) {
+    modal.close();
+  }
 }
 
 document.addEventListener("click", (e) => {
@@ -284,17 +353,20 @@ if (modalClose) {
   modalClose.addEventListener("click", closeCaseModal);
 }
 
-if (modal) {
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeCaseModal();
+// Fallback light-dismiss for browsers without native dialog closedby="any" (e.g. Safari)
+if (modal && !("closedBy" in HTMLDialogElement.prototype)) {
+  const isOutsideDialog = (e) => {
+    const r = modal.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  modal.addEventListener("pointerdown", (e) => {
+    pressedOutside = isOutsideDialog(e);
+  });
+  modal.addEventListener("pointerup", (e) => {
+    if (pressedOutside && isOutsideDialog(e)) closeCaseModal();
   });
 }
-
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && modal && modal.classList.contains("open")) {
-    closeCaseModal();
-  }
-});
 
 /* --------------------------------------------------------------------------
    Interactive Curation Checklist (localStorage persisted)
@@ -343,10 +415,18 @@ if (resetBtn) {
 }
 
 /* --------------------------------------------------------------------------
-   Masthead Mobile Menu, Reading Progress & Scroll Reveal
+   Masthead Mobile Menu, Reading Progress (Fallback) & Scroll Reveal
    -------------------------------------------------------------------------- */
 const navToggle = document.getElementById("nav-toggle");
 const navLinks = document.getElementById("nav-links");
+
+function closeMobileNav(returnFocus = false) {
+  if (!navLinks || !navToggle) return;
+  if (!navLinks.classList.contains("open")) return;
+  navLinks.classList.remove("open");
+  navToggle.setAttribute("aria-expanded", "false");
+  if (returnFocus) navToggle.focus();
+}
 
 if (navToggle && navLinks) {
   navToggle.addEventListener("click", () => {
@@ -355,36 +435,54 @@ if (navToggle && navLinks) {
   });
 
   navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      navToggle.setAttribute("aria-expanded", "false");
-    });
+    link.addEventListener("click", () => closeMobileNav(false));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (
+      navLinks.classList.contains("open") &&
+      !navLinks.contains(e.target) &&
+      e.target !== navToggle
+    ) {
+      closeMobileNav(false);
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMobileNav(true);
   });
 }
 
 const progressBar = document.getElementById("reading-progress");
-window.addEventListener(
-  "scroll",
-  () => {
-    if (!progressBar) return;
-    const scrollTop = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-    progressBar.style.width = `${pct}%`;
-  },
-  { passive: true }
-);
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.1 }
-);
+if (progressBar && !prefersReducedMotion && !CSS.supports("animation-timeline", "scroll()")) {
+  window.addEventListener(
+    "scroll",
+    () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+      progressBar.style.transform = `scaleX(${ratio})`;
+    },
+    { passive: true }
+  );
+}
 
-document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+const revealEls = document.querySelectorAll(".reveal");
+if (prefersReducedMotion) {
+  revealEls.forEach((el) => el.classList.add("visible"));
+} else {
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+  revealEls.forEach((el) => revealObserver.observe(el));
+}

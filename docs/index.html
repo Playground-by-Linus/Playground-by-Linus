@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <a href="#top" class="skip-link">跳至主要內容</a>
   <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 
   <!-- Masthead -->
@@ -22,7 +23,13 @@
         <span class="brand-issue">Taipei · Portfolio</span>
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="切換導覽選單" aria-expanded="false">選單</button>
+      <div class="masthead-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換深色模式" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+          <span class="theme-toggle-label">深色</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="切換導覽選單" aria-expanded="false" aria-controls="nav-links">選單</button>
+      </div>
 
       <nav aria-label="主要導覽">
         <ul class="nav-links" id="nav-links">
@@ -85,29 +92,29 @@
 
         <div class="experience-layout reveal">
           <div class="exp-tabs" role="tablist" aria-label="工作經歷切換">
-            <button class="exp-tab active" role="tab" aria-selected="true" data-exp="tsutaya" id="tab-tsutaya">
+            <button type="button" class="exp-tab active" role="tab" aria-selected="true" aria-controls="exp-panel" tabindex="0" data-exp="tsutaya" id="tab-tsutaya">
               <span class="exp-tab-period">2020/7 — 至今</span>
               <span class="exp-tab-brand">TSUTAYA BOOKSTORE &amp; WIRED TOKYO</span>
               <span class="exp-tab-role">品牌行銷企劃主任｜得利影視</span>
             </button>
-            <button class="exp-tab" role="tab" aria-selected="false" data-exp="npm" id="tab-npm">
+            <button type="button" class="exp-tab" role="tab" aria-selected="false" aria-controls="exp-panel" tabindex="-1" data-exp="npm" id="tab-npm">
               <span class="exp-tab-period">2018/5 — 2020/7</span>
               <span class="exp-tab-brand">國立故宮博物院</span>
               <span class="exp-tab-role">研究助理 / 展覽承辦窗口</span>
             </button>
-            <button class="exp-tab" role="tab" aria-selected="false" data-exp="misterdonut" id="tab-misterdonut">
+            <button type="button" class="exp-tab" role="tab" aria-selected="false" aria-controls="exp-panel" tabindex="-1" data-exp="misterdonut" id="tab-misterdonut">
               <span class="exp-tab-period">2017/6 — 2018/3</span>
               <span class="exp-tab-brand">Mister Donut Taiwan</span>
               <span class="exp-tab-role">數位行銷企劃專員｜統一多拿滋</span>
             </button>
-            <button class="exp-tab" role="tab" aria-selected="false" data-exp="afternoontea" id="tab-afternoontea">
+            <button type="button" class="exp-tab" role="tab" aria-selected="false" aria-controls="exp-panel" tabindex="-1" data-exp="afternoontea" id="tab-afternoontea">
               <span class="exp-tab-period">2015/8 — 2017/6</span>
               <span class="exp-tab-brand">Afternoon Tea Taiwan</span>
               <span class="exp-tab-role">行銷企劃專員｜統一午茶風光</span>
             </button>
           </div>
 
-          <article class="exp-panel" id="exp-panel" aria-live="polite">
+          <article class="exp-panel" id="exp-panel" role="tabpanel" aria-labelledby="tab-tsutaya" aria-live="polite">
             <!-- Populated by app.js -->
           </article>
         </div>
@@ -294,17 +301,17 @@
     </div>
   </footer>
 
-  <!-- Case Study Modal -->
-  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <!-- Case Study Modal (Native Top-Layer Dialog) -->
+  <dialog class="case-modal" id="case-modal" closedby="any" aria-labelledby="modal-title">
     <div class="modal-dialog">
-      <button class="modal-close" id="modal-close" aria-label="關閉視窗">✕</button>
+      <button type="button" class="modal-close" id="modal-close" aria-label="關閉視窗" autofocus>✕</button>
       <div class="modal-meta" id="modal-meta"></div>
-      <h3 class="modal-title" id="modal-title"></h3>
+      <h1 class="modal-title" id="modal-title"></h1>
       <p class="modal-org" id="modal-org"></p>
       <div class="modal-body" id="modal-body"></div>
       <ul class="modal-highlights" id="modal-highlights"></ul>
     </div>
-  </div>
+  </dialog>
 
   <script src="./app.js"></script>
 </body>
