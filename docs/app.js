@@ -47,6 +47,40 @@ const EXPERIENCE_DATA = {
   }
 };
 
+const EXPERIENCE_ILLUSTRATIONS = {
+  tsutaya: `
+    <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="38" cy="18" r="10" fill="var(--accent)" fill-opacity="0.2" stroke="var(--accent)" stroke-width="1.2"/>
+      <path d="M10 17 C17 15, 24 17, 28 21 C32 17, 39 15, 46 17 V41 C39 39, 32 41, 28 45 C24 41, 17 39, 10 41 Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <line x1="28" y1="21" x2="28" y2="45" stroke="var(--accent)" stroke-width="1.3"/>
+      <line x1="15" y1="24" x2="23" y2="24" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+      <line x1="15" y1="29" x2="23" y2="29" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+    </svg>`,
+  npm: `
+    <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="19" stroke="var(--border-strong)" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+      <path d="M22 14 H34 L38 35 H18 L22 14 Z" fill="var(--accent)" fill-opacity="0.16" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <line x1="28" y1="9" x2="28" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M16 42 C22 39, 34 39, 40 42" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M20 46 C24 44, 32 44, 36 46" stroke="var(--accent)" stroke-width="1.1" stroke-linecap="round"/>
+    </svg>`,
+  misterdonut: `
+    <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="26" cy="30" r="14" fill="var(--accent)" fill-opacity="0.16" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="26" cy="30" r="5" fill="var(--bg-paper)" stroke="var(--accent)" stroke-width="1.3"/>
+      <path d="M41 11 L42.6 15.4 L47 17 L42.6 18.6 L41 23 L39.4 18.6 L35 17 L39.4 15.4 Z" fill="var(--accent)"/>
+      <circle cx="15" cy="16" r="2" fill="currentColor"/>
+    </svg>`,
+  afternoontea: `
+    <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <path d="M14 24 H36 V31 C36 37.6 30.6 42 25 42 C19.4 42 14 37.6 14 31 V24 Z" fill="var(--accent)" fill-opacity="0.15" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M36 26 H40 C42.5 26 44 27.8 44 30 C44 32.2 42.5 34 40 34 H35.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="11" y1="45" x2="39" y2="45" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M22 18 C22 15, 25 14, 25 11" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M29 18 C29 15, 32 14, 32 11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>`
+};
+
 const PORTFOLIO_DATA = [
   {
     id: "tsutaya-curation",
@@ -55,6 +89,9 @@ const PORTFOLIO_DATA = [
     period: "2020 — 至今",
     title: "TSUTAYA BOOKSTORE & WIRED TOKYO 雙業態策展",
     org: "得利影視股份有限公司",
+    image: "./assets/work-tsutaya-curation.jpg",
+    imageAlt: "日系複合式書店選品展桌、手沖咖啡器皿與極簡多語系菜單陳列意象",
+    imageCaption: "BOOKSTORE × CAFE CURATION · 選品展桌、跨界快閃與全端菜單視覺統籌",
     summary: "統籌書店選品策展、複合式餐飲檔期、商場聯名快閃與 Accupass 票務營運，並獨立完成 KV 與多語系菜單視覺。",
     body: [
       "在同時涵蓋生活風格書店與複合式餐飲的雙業態架構下，主導年度行銷檔期與預算控管，整合線上社群聲量與線下門市體驗。",
@@ -74,6 +111,9 @@ const PORTFOLIO_DATA = [
     period: "2018 — 2020",
     title: "《動物藝想》新媒體藝術展與沉浸式劇場",
     org: "國立故宮博物院",
+    image: "./assets/work-npm-theater.jpg",
+    imageAlt: "暗場美術館中結合青銅編鐘與水墨靈獸山水的沉浸式光影投影劇場",
+    imageCaption: "IMMERSIVE MEDIA THEATER · 《動物藝想》與《大雅韶音》宗周鐘聲光投影劇場",
     summary: "與香港城市大學攜手籌辦，結合院藏文物與新媒體藝術，並統籌台中與高雄移展、宗周鐘沉浸投影劇場及互動裝置。",
     body: [
       "擔任展覽承辦窗口，協調公部門標案流程與跨界軟硬體製作團隊，將古今文物轉譯為具臨場感的新媒體藝術體驗。",
@@ -93,6 +133,9 @@ const PORTFOLIO_DATA = [
     period: "2018 — 2020",
     title: "數位典藏 3D 立體塑模與偏鄉館校教育推廣",
     org: "國立故宮博物院",
+    image: "./assets/work-npm-3d-edu.jpg",
+    imageAlt: "古典青銅陶器搭配 3D 數位網格結構線稿、VR 頭戴裝置與木質教具的工作桌意象",
+    imageCaption: "3D ARCHIVE × STEAM VR · 文物數位立體塑模與偏鄉校園虛擬實境教具",
     summary: "推動院藏文物 3D 數位建模與開放素材應用，並結合 STEAM、Maker 與 VR 教具深入偏鄉校園實地教學。",
     body: [
       "延續虛擬博物館數位典藏成果，注入新科技應用元素，提升典藏素材在研究、展覽與多媒體影片製作的再利用彈性。",
@@ -111,6 +154,9 @@ const PORTFOLIO_DATA = [
     period: "2017 — 2018",
     title: "Mister Donut 多平台數位社群與聯名視覺",
     org: "統一多拿滋股份有限公司",
+    image: "./assets/work-misterdonut-social.jpg",
+    imageAlt: "陽光亞麻桌巾上的手作甜甜圈、冰咖啡、植物插畫明信片與復古相機俯拍生活攝影",
+    imageCaption: "SOCIAL CONTENT & LIFESTYLE · Instagram 質感影像、插畫連載與 LINE 導客企劃",
     summary: "整合 Facebook 議題插畫、Instagram 風格攝影、LINE 官方帳號導客工具與品牌官網季節主題維運。",
     body: [
       "依據不同社群媒體受眾輪廓規劃差異化內容：Facebook 聚焦話題互動與時事趣味圖文；Instagram 建立年輕質感生活影像與 Hashtag 風潮。",
@@ -129,6 +175,9 @@ const PORTFOLIO_DATA = [
     period: "2015 — 2017",
     title: "Afternoon Tea 節慶檔期與全通路廣宣設計",
     org: "統一午茶風光股份有限公司",
+    image: "./assets/work-afternoontea-retail.jpg",
+    imageAlt: "木質午茶餐桌上的季節菜單冊、桌上型 POP 立牌、玻璃茶壺琥珀紅茶與法式千層甜點",
+    imageCaption: "SEASONAL MENU & RETAIL POP · 節慶套餐企劃、Special Menu 與百貨檔期視覺",
     summary: "企劃節慶與會員專屬活動、季節餐點組合，並獨立完成 Special Menu 排版、店裝 POP 與百貨檔期 DM 設計。",
     body: [
       "緊扣春夏秋冬節慶氛圍與會員制度，規劃門市專屬回饋與季節套餐提案，同時確保餐飲與生活雜貨的雙線品牌形象一致性。",
@@ -148,6 +197,9 @@ const PORTFOLIO_DATA = [
     period: "Ongoing",
     title: "AI 輔助企劃與跨店營運自動化實驗",
     org: "Playground by Linus",
+    image: "./assets/work-ai-workflow.jpg",
+    imageAlt: "暖白紙本筆記本上的建築網格草圖延伸出赤陶色貝茲曲線節點與模組化版面的複合媒材插畫",
+    imageCaption: "HUMAN CURATION × AI SYSTEM · 結合 Gemini / Claude / Cursor 的企劃與營運自動化",
     summary: "結合 Gemini、Claude、Cursor 與 GitHub 自動化工具，探索企劃結構化、知識管理與日常營運數位化流程。",
     body: [
       "將多年實體品牌行銷與跨店營運經驗結合現代 AI 工具鏈，測試如何讓繁瑣的跨店資訊整理、提案發想與文件維護更輕量可靠。",
@@ -211,12 +263,16 @@ const expPanel = document.getElementById("exp-panel");
 function renderExperience(key) {
   const data = EXPERIENCE_DATA[key];
   if (!data || !expPanel) return;
+  const illust = EXPERIENCE_ILLUSTRATIONS[key] || "";
 
   expPanel.innerHTML = `
     <div class="exp-panel-header">
-      <div class="exp-panel-meta">${data.meta}</div>
-      <h3 class="exp-panel-title">${data.title}</h3>
-      <p class="exp-panel-org">${data.org}</p>
+      <div>
+        <div class="exp-panel-meta">${data.meta}</div>
+        <h3 class="exp-panel-title">${data.title}</h3>
+        <p class="exp-panel-org">${data.org}</p>
+      </div>
+      ${illust ? `<div class="exp-illust" aria-hidden="true">${illust}</div>` : ""}
     </div>
     <ul class="exp-list">
       ${data.items.map((item) => `<li>${item}</li>`).join("")}
@@ -276,16 +332,21 @@ function renderPortfolioCards() {
     (item) => `
     <article class="work-card" data-category="${item.category}">
       <div>
-        <div class="work-meta">
-          <span class="work-cat">${item.categoryLabel}</span>
-          <span>${item.period}</span>
+        <div class="work-media" data-case="${item.id}">
+          <img src="${item.image}" alt="${item.imageAlt}" loading="lazy" decoding="async" width="1200" height="675" />
         </div>
-        <h3 class="work-title">${item.title}</h3>
-        <p class="work-summary">${item.summary}</p>
+        <div class="work-content">
+          <div class="work-meta">
+            <span class="work-cat">${item.categoryLabel}</span>
+            <span>${item.period}</span>
+          </div>
+          <h3 class="work-title">${item.title}</h3>
+          <p class="work-summary">${item.summary}</p>
+        </div>
       </div>
       <div class="work-footer">
         <span class="work-org">${item.org}</span>
-        <button class="work-more" data-case="${item.id}" id="case-btn-${item.id}">查看詳情 →</button>
+        <button type="button" class="work-more" data-case="${item.id}" id="case-btn-${item.id}">查看詳情 →</button>
       </div>
     </article>
   `
@@ -317,6 +378,9 @@ const modalClose = document.getElementById("modal-close");
 const modalMeta = document.getElementById("modal-meta");
 const modalTitle = document.getElementById("modal-title");
 const modalOrg = document.getElementById("modal-org");
+const modalFigure = document.getElementById("modal-figure");
+const modalImg = document.getElementById("modal-img");
+const modalCaption = document.getElementById("modal-caption");
 const modalBody = document.getElementById("modal-body");
 const modalHighlights = document.getElementById("modal-highlights");
 
@@ -327,6 +391,14 @@ function openCaseModal(caseId) {
   modalMeta.textContent = `${item.categoryLabel} · ${item.period}`;
   modalTitle.textContent = item.title;
   modalOrg.textContent = item.org;
+  if (modalFigure && modalImg && item.image) {
+    modalFigure.hidden = false;
+    modalImg.src = item.image;
+    modalImg.alt = item.imageAlt || item.title;
+    if (modalCaption) modalCaption.textContent = item.imageCaption || "";
+  } else if (modalFigure) {
+    modalFigure.hidden = true;
+  }
   modalBody.innerHTML = item.body.map((p) => `<p>${p}</p>`).join("");
   modalHighlights.innerHTML = item.highlights.map((h) => `<li>${h}</li>`).join("");
 

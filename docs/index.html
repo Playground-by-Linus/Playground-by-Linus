@@ -67,10 +67,16 @@
 
         <div class="hero-visual">
           <figure class="hero-frame" style="margin:0;">
-            <img src="./assets/hero-curation.jpg" alt="結合書店選品策展、咖啡餐飲與數位光影的策展空間意象" />
+            <img src="./assets/hero-curation.jpg" alt="結合書店選品策展、咖啡餐飲與數位光影的策展空間意象" fetchpriority="high" width="1152" height="864" />
           </figure>
           <div class="hero-caption">
-            <span>CURATION × RETAIL × DIGITAL</span>
+            <span class="hero-caption-mark">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.1" />
+                <path d="M8 3.2L9.3 6.7L12.8 8L9.3 9.3L8 12.8L6.7 9.3L3.2 8L6.7 6.7L8 3.2Z" fill="var(--accent)" />
+              </svg>
+              CURATION × RETAIL × DIGITAL
+            </span>
             <span>TAIPEI, TAIWAN</span>
           </div>
         </div>
@@ -137,7 +143,7 @@
         <!-- Featured Banner -->
         <div class="featured-banner reveal">
           <div class="featured-banner-media">
-            <img src="./assets/museum-exhibition.jpg" alt="博物館新媒體藝術展覽與互動光影空間" />
+            <img src="./assets/museum-exhibition.jpg" alt="博物館新媒體藝術展覽與互動光影空間" loading="lazy" decoding="async" width="1344" height="756" />
           </div>
           <div class="featured-banner-body">
             <div class="featured-label">Featured Archive · 2018 — 2020</div>
@@ -182,29 +188,106 @@
         <div class="handbook-grid reveal">
           <!-- Toolbox -->
           <div class="panel-box">
+            <div class="panel-illustration" aria-hidden="true">
+              <svg viewBox="0 0 440 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="var(--border-strong)" stroke-width="0.9" stroke-dasharray="3 3">
+                  <line x1="16" y1="42" x2="424" y2="42" />
+                  <line x1="110" y1="10" x2="110" y2="74" />
+                  <line x1="220" y1="10" x2="220" y2="74" />
+                  <line x1="330" y1="10" x2="330" y2="74" />
+                </g>
+                <!-- Strategy Circle -->
+                <circle cx="110" cy="42" r="24" fill="var(--accent)" fill-opacity="0.14" stroke="var(--accent)" stroke-width="1.3" />
+                <circle cx="110" cy="42" r="5" fill="var(--accent)" />
+                <!-- Visual Grid Frame -->
+                <rect x="196" y="18" width="48" height="48" rx="4" fill="var(--bg-cream)" stroke="var(--ink-primary)" stroke-width="1.3" />
+                <line x1="196" y1="34" x2="244" y2="34" stroke="var(--ink-primary)" stroke-width="1" />
+                <line x1="214" y1="34" x2="214" y2="66" stroke="var(--ink-primary)" stroke-width="1" />
+                <circle cx="229" cy="50" r="7" fill="var(--accent)" fill-opacity="0.28" stroke="var(--accent)" stroke-width="1.1" />
+                <!-- AI Node Bezier -->
+                <path d="M134 42 C 156 22, 174 22, 196 42" stroke="var(--accent)" stroke-width="1.2" />
+                <path d="M244 42 C 266 62, 284 62, 306 42" stroke="var(--accent)" stroke-width="1.2" />
+                <circle cx="330" cy="42" r="24" fill="var(--bg-cream)" stroke="var(--ink-primary)" stroke-width="1.3" />
+                <path d="M330 27 L333.5 38.5 L345 42 L333.5 45.5 L330 57 L326.5 45.5 L315 42 L326.5 38.5 Z" fill="var(--accent)" />
+              </svg>
+              <div class="panel-illustration-caption">STRATEGY × VISUAL CRAFT × AI WORKFLOW</div>
+            </div>
+
             <h3 class="panel-box-title">核心專長與設計／AI 工具箱</h3>
             <p class="panel-box-desc">從品牌策略談判到主視覺完稿與數位自動化的一站式實務配置。</p>
 
             <div class="tool-group">
-              <div class="tool-group-label">BRAND &amp; CURATION</div>
-              <div class="tool-group-items">品牌策略擬定、跨界聯名策展、商場檔期談判、公關媒體整合、社群經營與會員分析、預算編製控管</div>
+              <div class="tool-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="var(--accent-soft)" stroke="var(--accent)" />
+                </svg>
+              </div>
+              <div>
+                <div class="tool-group-label">BRAND &amp; CURATION</div>
+                <div class="tool-group-items">品牌策略擬定、跨界聯名策展、商場檔期談判、公關媒體整合、社群經營與會員分析、預算編製控管</div>
+              </div>
             </div>
             <div class="tool-group">
-              <div class="tool-group-label">VISUAL &amp; MULTIMEDIA</div>
-              <div class="tool-group-items">Adobe Photoshop、Adobe Illustrator、After Effects、3ds Max（KV / 海報 / POP / 多語系菜單 / 展件）</div>
+              <div class="tool-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" stroke="var(--accent)" />
+                  <circle cx="11" cy="11" r="2" />
+                </svg>
+              </div>
+              <div>
+                <div class="tool-group-label">VISUAL &amp; MULTIMEDIA</div>
+                <div class="tool-group-items">Adobe Photoshop、Adobe Illustrator、After Effects、3ds Max（KV / 海報 / POP / 多語系菜單 / 展件）</div>
+              </div>
             </div>
             <div class="tool-group">
-              <div class="tool-group-label">GENERATIVE AI &amp; AUTOMATION</div>
-              <div class="tool-group-items">Gemini、Claude、Cursor、GitHub Actions（AI 輔助企劃發想、跨店營運資訊整合與自動化工作流）</div>
+              <div class="tool-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="var(--accent)" fill="var(--accent-soft)" />
+                  <path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16z" />
+                </svg>
+              </div>
+              <div>
+                <div class="tool-group-label">GENERATIVE AI &amp; AUTOMATION</div>
+                <div class="tool-group-items">Gemini、Claude、Cursor、GitHub Actions（AI 輔助企劃發想、跨店營運資訊整合與自動化工作流）</div>
+              </div>
             </div>
             <div class="tool-group">
-              <div class="tool-group-label">OFFICE &amp; WEB</div>
-              <div class="tool-group-items">Excel / PowerPoint / Word、Visio、HTML / CSS / PHP</div>
+              <div class="tool-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <line x1="3" y1="9" x2="21" y2="9" stroke="var(--accent)" />
+                  <line x1="9" y1="20" x2="9" y2="9" />
+                </svg>
+              </div>
+              <div>
+                <div class="tool-group-label">OFFICE &amp; WEB</div>
+                <div class="tool-group-items">Excel / PowerPoint / Word、Visio、HTML / CSS / PHP</div>
+              </div>
             </div>
           </div>
 
           <!-- Interactive Curation Checklist -->
           <div class="panel-box">
+            <div class="panel-illustration" aria-hidden="true">
+              <svg viewBox="0 0 440 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M44 42 C 88 18, 122 66, 166 42 C 210 18, 244 66, 288 42 C 332 18, 360 58, 396 42" stroke="var(--border-strong)" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="44" y1="42" x2="396" y2="42" stroke="var(--accent)" stroke-width="1.1" stroke-opacity="0.45" />
+                <circle cx="44" cy="42" r="13" fill="var(--bg-cream)" stroke="var(--accent)" stroke-width="1.4" />
+                <circle cx="44" cy="42" r="4" fill="var(--accent)" />
+                <circle cx="132" cy="42" r="13" fill="var(--bg-cream)" stroke="var(--ink-primary)" stroke-width="1.2" />
+                <rect x="127" y="37" width="10" height="10" stroke="var(--ink-primary)" stroke-width="1.2" />
+                <circle cx="220" cy="42" r="13" fill="var(--bg-cream)" stroke="var(--accent)" stroke-width="1.4" />
+                <path d="M215 42 H225 M220 37 V47" stroke="var(--accent)" stroke-width="1.4" />
+                <circle cx="308" cy="42" r="13" fill="var(--bg-cream)" stroke="var(--ink-primary)" stroke-width="1.2" />
+                <polygon points="308,35 314,47 302,47" stroke="var(--ink-primary)" stroke-width="1.2" fill="none" />
+                <circle cx="396" cy="42" r="13" fill="var(--accent)" />
+                <path d="M391 42 L394.5 45.5 L401.5 38.5" stroke="#faf7f2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <div class="panel-illustration-caption">01 STORY → 02 VENUE → 03 TICKET → 04 KV/MENU → 05 REVIEW</div>
+            </div>
+
             <h3 class="panel-box-title">跨界策展與快閃活動檢核表</h3>
             <p class="panel-box-desc">可點擊勾選的實戰執行清單，進度會自動保留於瀏覽器中。</p>
 
@@ -265,6 +348,28 @@
           </div>
 
           <aside class="about-aside">
+            <figure class="aside-illustration">
+              <svg viewBox="0 0 320 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="跨界策展架構插畫：融合零售場域、博物館敘事、視覺設計與 AI 工作流">
+                <g stroke="var(--border-strong)" stroke-width="0.75" stroke-dasharray="3 3">
+                  <line x1="16" y1="32" x2="304" y2="32" />
+                  <line x1="16" y1="98" x2="304" y2="98" />
+                  <line x1="16" y1="164" x2="304" y2="164" />
+                  <line x1="160" y1="14" x2="160" y2="182" />
+                </g>
+                <circle cx="128" cy="102" r="50" fill="var(--accent)" fill-opacity="0.15" stroke="var(--accent)" stroke-width="1.25" />
+                <circle cx="192" cy="102" r="50" fill="var(--ink-primary)" fill-opacity="0.05" stroke="var(--ink-primary)" stroke-width="1.25" />
+                <circle cx="160" cy="70" r="40" stroke="var(--ink-secondary)" stroke-width="1" stroke-dasharray="4 3" />
+                <path d="M160 84 L164 95 L175 99 L164 103 L160 114 L156 103 L145 99 L156 95 Z" fill="var(--accent)" />
+                <circle cx="128" cy="102" r="2.8" fill="var(--accent)" />
+                <circle cx="192" cy="102" r="2.8" fill="var(--ink-primary)" />
+                <circle cx="160" cy="30" r="2.8" fill="var(--ink-secondary)" />
+                <text x="72" y="106" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">STORY</text>
+                <text x="206" y="106" fill="var(--ink-primary)" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">SPACE</text>
+                <text x="142" y="23" fill="var(--ink-muted)" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">VISUAL × AI</text>
+              </svg>
+              <figcaption>CURATORIAL MATRIX · 25.03°N TAIPEI</figcaption>
+            </figure>
+
             <div class="aside-block">
               <div class="aside-label">Base</div>
               <div class="aside-val">台北市（Taipei, Taiwan）</div>
@@ -308,6 +413,10 @@
       <div class="modal-meta" id="modal-meta"></div>
       <h1 class="modal-title" id="modal-title"></h1>
       <p class="modal-org" id="modal-org"></p>
+      <figure class="modal-figure" id="modal-figure">
+        <img id="modal-img" src="" alt="" loading="lazy" decoding="async" width="1200" height="675" />
+        <figcaption id="modal-caption"></figcaption>
+      </figure>
       <div class="modal-body" id="modal-body"></div>
       <ul class="modal-highlights" id="modal-highlights"></ul>
     </div>
